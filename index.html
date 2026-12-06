@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e8">
+<title>Erros e incertezas · FQA 10.º ano</title>
+<style>
+:root{color-scheme:light;--paper:#f4f0e8;--surface:#fffdf8;--ink:#202922;--muted:#68716a;--line:#dedbd1;--orange:#d76735;--orange-dark:#a9431d;--green:#356b52;--green-pale:#e7efe7;--blue:#496a78;--blue-pale:#e8eef0;--yellow:#f3e7bb;--shadow:0 14px 42px rgba(44,47,38,.08);--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}button,input{font:inherit}button{color:inherit}.topbar{height:58px;padding:0 clamp(18px,5vw,64px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(244,240,232,.92)}.brand{display:flex;gap:11px;align-items:center;font-weight:750;font-size:12px;letter-spacing:.11em;text-transform:uppercase}.brand-mark{width:25px;height:25px;border:1.5px solid var(--orange);border-radius:50%;display:grid;place-items:center;color:var(--orange);font-family:var(--serif);font-size:15px}.top-meta{color:var(--muted);font-size:12px}.shell{max-width:1240px;margin:0 auto;padding:34px clamp(16px,4vw,48px) 80px;display:grid;grid-template-columns:208px minmax(0,1fr);gap:46px}.rail{position:sticky;top:28px;align-self:start;padding-top:8px}.rail-label,.eyebrow{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:700}.rail-label{margin:0 0 12px 12px}.toc{display:grid;gap:4px}.toc a{display:flex;align-items:center;gap:10px;padding:10px 12px;text-decoration:none;color:#606a62;border-radius:9px;font-size:13px;transition:background .2s,color .2s}.toc a:hover,.toc a.active{background:var(--surface);color:var(--ink)}.toc a.active{box-shadow:inset 2px 0 var(--orange);font-weight:700}.toc-num{font-family:var(--serif);font-size:13px;color:var(--orange);min-width:18px}.rail-note{margin:30px 10px 0;padding-top:15px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.5}.rail-note strong{color:var(--ink);font-weight:650}.content{min-width:0;max-width:890px}.intro{padding:5px 0 30px;border-bottom:1px solid var(--line);margin-bottom:32px}.intro-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}.tag{border:1px solid #d8cfc1;border-radius:999px;padding:5px 10px;color:#6d6256;font-size:11px;white-space:nowrap}.intro h1{font:normal clamp(40px,6vw,68px)/.98 var(--serif);letter-spacing:-.045em;margin:0 0 16px;max-width:690px}.intro h1 em{color:var(--orange);font-style:normal}.intro p{max-width:600px;color:#59635b;margin:0;font-size:16px}.intro-foot{margin-top:25px;display:flex;align-items:center;gap:15px;color:var(--muted);font-size:11px}.progress-track{height:4px;background:#dfdacf;border-radius:4px;flex:1;max-width:210px;overflow:hidden}.progress-bar{height:100%;width:0;background:var(--orange);transition:width .35s ease}.section{padding:30px 0 38px;border-bottom:1px solid var(--line);scroll-margin-top:22px}.section:last-child{border-bottom:0}.section-head{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}.section-index{color:var(--orange);font:italic 17px var(--serif)}h2{font:normal clamp(27px,4vw,38px)/1.1 var(--serif);letter-spacing:-.025em;margin:0}h3{font-size:14px;line-height:1.3;margin:0 0 7px}.lead{max-width:700px;color:#5d675f;margin:0 0 22px}.measure-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(190px,.85fr);gap:14px}.paper-panel,.rule-panel{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:19px 20px}.formula{font:normal clamp(20px,3vw,28px)/1.35 var(--serif);letter-spacing:.01em}.formula .accent{color:var(--orange-dark)}.tiny{font-size:12px;color:var(--muted);margin:8px 0 0}.example-band{margin-top:14px;border-radius:10px;background:#f3e7bb;padding:13px 16px;font-size:13px}.example-band strong{font-weight:700}.error-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.error-item{padding:17px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;min-height:150px}.error-item .symbol{font:normal 23px var(--serif);color:var(--orange);margin-bottom:12px}.error-item p{font-size:12px;color:var(--muted);margin:0}.question{margin-top:14px;padding:17px 19px;background:#e8eef0;border-radius:12px}.question p{margin:0 0 11px;font-size:13px}.choices{display:flex;flex-wrap:wrap;gap:8px}.choice,.small-button,.action-button{border:1px solid #cbd4d5;background:#f8fbfb;border-radius:999px;padding:8px 13px;font-size:12px;cursor:pointer;transition:transform .16s ease,background .16s ease,border-color .16s ease}.choice:hover,.small-button:hover,.action-button:hover{transform:translateY(-1px);border-color:var(--blue)}.choice:focus-visible,.small-button:focus-visible,.action-button:focus-visible,input:focus-visible,.toc a:focus-visible{outline:3px solid rgba(215,103,53,.35);outline-offset:2px}.feedback{min-height:20px;margin:10px 0 0;font-size:12px;font-weight:650}.feedback.good{color:var(--green)}.feedback.bad{color:#a9431d}.rules-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.rule-panel{padding:17px}.rule-panel .eyebrow{color:var(--orange-dark);margin-bottom:9px}.rule-panel p{margin:0;font-size:12px;color:var(--muted)}.rule-panel strong{color:var(--ink)}.lab{background:#202922;color:#f8f5ed;border-radius:16px;padding:clamp(19px,4vw,30px);margin-top:12px;box-shadow:var(--shadow)}.lab-top{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}.lab .eyebrow{color:#c9a58e}.lab h3{font:normal 24px var(--serif);margin:4px 0 6px}.lab-intro{color:#c5c9c1;font-size:12px;margin:0;max-width:540px}.lab-badge{border:1px solid #697367;border-radius:999px;padding:5px 9px;color:#dce3d7;font-size:10px;white-space:nowrap}.lab-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,.8fr);gap:24px;margin-top:24px}.field-label{display:block;font-size:11px;color:#c5c9c1;margin-bottom:7px}.lab textarea{display:block;width:100%;min-height:83px;resize:vertical;background:#2b352d;border:1px solid #566055;border-radius:9px;color:#fffdf8;padding:12px;font:13px/1.7 var(--sans)}.lab textarea::placeholder{color:#a6aea3}.lab-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}.hint{color:#aeb6ab;font-size:10px}.action-button{background:#e87a46;border-color:#e87a46;color:#1e2821;font-weight:750;padding:9px 15px}.lab-result{border-left:1px solid #586356;padding-left:21px}.lab-result .eyebrow{color:#c9a58e}.result-main{font:normal 22px/1.3 var(--serif);margin:7px 0 14px;color:#fffdf8}.result-steps{font-size:11px;color:#c5c9c1;margin:0;padding-left:16px}.result-steps li{padding:3px 0}.lab-note{color:#c5c9c1;font-size:11px;margin:15px 0 0;padding-top:13px;border-top:1px solid #485247}.lab-note strong{color:#f1c181}.target-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.target-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 14px 15px}.target-card svg{display:block;width:100%;height:auto;max-height:116px}.target-card h3{font:normal 17px var(--serif);margin:9px 0 4px}.target-card p{color:var(--muted);font-size:11px;margin:0}.target-ring{fill:none;stroke:#c9c8b9;stroke-width:1}.target-center{fill:var(--orange);opacity:.9}.target-dot{fill:#496a78}.compare-strip{margin-top:13px;padding:15px 17px;border-radius:11px;background:var(--green-pale);font-size:12px;color:#355340}.compare-strip strong{color:#1e422d}.practice{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}.practice-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.practice-head p{margin:5px 0 0;color:var(--muted);font-size:12px}.source-label{font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 8px;white-space:nowrap}.measurements{font:normal 20px var(--serif);margin:17px 0;padding:11px 13px;background:#f4f0e8;border-radius:8px;letter-spacing:.02em}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0}.answer-field label{display:block;font-size:11px;color:#59635b;margin-bottom:5px}.answer-field input{width:100%;border:1px solid #d6d2c8;border-radius:8px;background:#fffefa;padding:10px 11px;color:var(--ink)}.form-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.small-button{background:var(--ink);border-color:var(--ink);color:white;font-weight:700}.practice-result{margin-top:14px;font-size:12px;color:var(--muted)}.solution{margin-top:14px;padding:14px 16px;background:var(--green-pale);border-radius:9px;font-size:12px;color:#31513e}.solution[hidden]{display:none}.solution ul{margin:8px 0 0;padding-left:18px}.solution li{margin:4px 0}.footer{padding:25px 0 0;color:var(--muted);font-size:11px}.footer span{color:var(--orange-dark)}
+@media(max-width:820px){.shell{display:block;padding-top:20px}.rail{position:relative;top:auto;padding:0;margin-bottom:21px}.rail-label,.rail-note{display:none}.toc{display:flex;overflow-x:auto;padding:3px 1px 7px;scrollbar-width:thin}.toc a{flex:none;white-space:nowrap;padding:8px 10px}.toc a.active{box-shadow:inset 0 -2px var(--orange)}.content{max-width:none}.topbar{padding-inline:18px}.top-meta{font-size:10px}}
+@media(max-width:560px){.topbar{height:52px}.top-meta{display:none}.intro h1{font-size:48px}.measure-row,.lab-layout{grid-template-columns:1fr}.error-list,.rules-grid{grid-template-columns:1fr}.error-item{min-height:0}.error-item .symbol{margin-bottom:6px}.lab-result{border-left:0;border-top:1px solid #586356;padding:16px 0 0}.lab-top{display:block}.lab-badge{display:inline-block;margin-top:11px}.target-grid{gap:8px}.target-card{padding:10px}.form-grid{grid-template-columns:1fr}.section-head{gap:10px}.intro-foot{flex-wrap:wrap}.progress-track{max-width:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+@media print{body{background:white}.topbar,.rail,.action-button,.choices,.form-foot{display:none!important}.shell{display:block;padding:0}.content{max-width:none}.section,.intro{break-inside:avoid}.lab{background:white;color:#202922;border:1px solid #aaa;box-shadow:none}.lab-intro,.lab .eyebrow,.lab-result .eyebrow,.result-steps,.lab-note{color:#333}.lab textarea{color:#111;background:white}.lab-result{border-color:#aaa}.result-main{color:#111}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">±</span><span>Laboratório de medição</span></div>
+  <div class="top-meta">Física e Química A <span aria-hidden="true">·</span> 10.º ano</div>
+</header>
+<div class="shell">
+  <aside class="rail" aria-label="Navegação do tema">
+    <p class="rail-label">Percurso de estudo</p>
+    <nav class="toc">
+      <a href="#medir" class="active"><span class="toc-num">01</span> Medir</a>
+      <a href="#erros"><span class="toc-num">02</span> Erros</a>
+      <a href="#incerteza"><span class="toc-num">03</span> Incerteza</a>
+      <a href="#laboratorio"><span class="toc-num">04</span> Laboratório</a>
+      <a href="#precisao"><span class="toc-num">05</span> Precisão e exatidão</a>
+      <a href="#praticar"><span class="toc-num">06</span> Praticar</a>
+    </nav>
+    <p class="rail-note"><strong>Uma ideia para guardar</strong><br>Precisão: medições próximas umas das outras. Exatidão: média próxima do valor de referência.</p>
+  </aside>
+  <main class="content">
+    <section class="intro" id="topo">
+      <div class="intro-top"><span class="eyebrow">Medição em química · tema de estudo</span><span class="tag">Caderno aberto? Não é preciso.</span></div>
+      <h1>Erros <em>&</em><br>incertezas</h1>
+      <p>Uma medição nunca é perfeita. Aprende a descrever o que mediste, a estimar a incerteza e a decidir se o resultado é preciso e exato.</p>
+      <div class="intro-foot"><span id="progress-text">Percurso de estudo</span><div class="progress-track" role="progressbar" aria-label="Progresso no percurso" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0"><div class="progress-bar" id="progress-bar"></div></div><span>6 partes</span></div>
+    </section>
+
+    <section class="section" id="medir">
+      <div class="section-head"><span class="section-index">01</span><h2>Medir é comparar</h2></div>
+      <p class="lead">Medir uma grandeza é compará-la com outra da mesma espécie, escolhida como unidade. O resultado da medição é sempre um número acompanhado da unidade.</p>
+      <div class="measure-row">
+        <div class="paper-panel"><div class="eyebrow">A diferença importa</div><div class="formula"><span class="accent">Medição</span> = o ato de medir<br><span class="accent">Medida</span> = valor + unidade</div><p class="tiny">Exemplo: 10,0 mL é uma medida de volume.</p></div>
+        <div class="paper-panel"><div class="eyebrow">Duas maneiras</div><p style="margin:0 0 10px;font-size:12px"><strong>Direta</strong> · lê-se no instrumento, como a massa numa balança.</p><p style="margin:0;font-size:12px"><strong>Indireta</strong> · calcula-se a partir de outras medidas, como ρ = m/V.</p></div>
+      </div>
+      <div class="example-band"><strong>Pensa nisto:</strong> para calcular a massa volúmica, medes diretamente a massa e o volume; depois calculas ρ = m/V.</div>
+    </section>
+
+    <section class="section" id="erros">
+      <div class="section-head"><span class="section-index">02</span><h2>De onde vêm os erros?</h2></div>
+      <p class="lead">Os erros experimentais não significam que fizeste tudo mal. Identificar a causa ajuda a escolher como reduzir o seu efeito.</p>
+      <div class="error-list">
+        <article class="error-item"><div class="symbol" aria-hidden="true">01</div><h3>Resolução</h3><p>A escala limita o detalhe que consegues ler. Uma régua só graduada em milímetros não distingue décimas de milímetro.</p></article>
+        <article class="error-item"><div class="symbol" aria-hidden="true">02</div><h3>Aleatório</h3><p>Varia de forma imprevisível, ora para mais, ora para menos. Vibrações durante uma pesagem são um exemplo.</p></article>
+        <article class="error-item"><div class="symbol" aria-hidden="true">03</div><h3>Sistemático</h3><p>Desvia sempre no mesmo sentido. Um instrumento mal calibrado pode dar leituras sempre demasiado altas.</p></article>
+      </div>
+      <div class="question" data-quiz="systematic">
+        <p><strong>Experimenta:</strong> uma balança descalibrada acrescenta sempre 0,2 g. Que tipo de erro é este?</p>
+        <div class="choices"><button class="choice" data-answer="random">Aleatório</button><button class="choice" data-answer="systematic">Sistemático</button><button class="choice" data-answer="resolution">De resolução</button></div>
+        <p class="feedback" aria-live="polite"></p>
+      </div>
+      <p class="tiny" style="margin-top:13px">Para reduzir: repete medições para atenuar erros aleatórios; calibra instrumentos para corrigir erros sistemáticos; usa um instrumento mais sensível para reduzir o efeito da resolução.</p>
+    </section>
+
+    <section class="section" id="incerteza">
+      <div class="section-head"><span class="section-index">03</span><h2>Escrever uma medida</h2></div>
+      <p class="lead">O valor medido é uma estimativa. A incerteza indica a margem dentro da qual esperamos encontrar o valor da grandeza.</p>
+      <div class="paper-panel" style="margin-bottom:13px"><div class="eyebrow">Forma de apresentação</div><div class="formula">medida = (<span class="accent">valor ± incerteza</span>) unidade</div><p class="tiny">Valor e incerteza usam a mesma unidade e o mesmo número de casas decimais.</p></div>
+      <div class="rules-grid">
+        <article class="rule-panel"><div class="eyebrow">Incerteza indicada</div><h3>Usa o valor inscrito</h3><p>Se o fabricante indicar uma incerteza, por exemplo <strong>± 0,02 mL</strong>, é esse o valor a usar.</p></article>
+        <article class="rule-panel"><div class="eyebrow">Instrumento analógico</div><h3>Metade da menor divisão</h3><p>Proveta graduada de 1 mL em 1 mL: incerteza de leitura <strong>± 0,5 mL</strong>.</p></article>
+        <article class="rule-panel"><div class="eyebrow">Instrumento digital</div><h3>Menor valor apresentado</h3><p>Balança que apresenta centésimos de grama: incerteza de leitura <strong>± 0,01 g</strong>.</p></article>
+      </div>
+      <div class="example-band"><strong>Exemplo:</strong> V = (10,0 ± 0,5) mL quer dizer que o volume está entre 9,5 mL e 10,5 mL.</div>
+    </section>
+
+    <section class="section" id="laboratorio">
+      <div class="section-head"><span class="section-index">04</span><h2>Laboratório de medições</h2></div>
+      <p class="lead">Altera os valores e vê como mudam a média, o maior desvio e a incerteza. Começamos com as cinco medições da largura da folha A4 do exercício resolvido.</p>
+      <div class="lab">
+        <div class="lab-top"><div><div class="eyebrow">Medições repetidas · régua analógica</div><h3>Calcula a incerteza</h3><p class="lab-intro">Insere valores separados por espaço ou ponto e vírgula; usa vírgula ou ponto decimal. A incerteza de leitura da régua é ± 0,05 cm.</p></div><span class="lab-badge">Dados do exercício</span></div>
+        <div class="lab-layout">
+          <div><label class="field-label" for="measurements">Larguras medidas / cm</label><textarea id="measurements" spellcheck="false" aria-describedby="lab-help">20,95; 21,10; 21,00; 21,05; 21,05</textarea><div class="lab-bottom"><span class="hint" id="lab-help">Regra: faz um número ímpar de medições.</span><button class="action-button" id="calculate">Calcular resultado</button></div></div>
+          <div class="lab-result" aria-live="polite"><div class="eyebrow">Resultado</div><div class="result-main" id="result-main">L = (21,03 ± 0,08) cm</div><ol class="result-steps" id="result-steps"><li>Média: 105,15 ÷ 5 = 21,03 cm</li><li>Maior desvio absoluto: 0,08 cm</li><li>Usa-se o maior entre 0,08 cm e 0,05 cm</li><li>Incerteza relativa: 0,38 %</li></ol></div>
+        </div>
+        <p class="lab-note"><strong>O que acontece se todas as medidas forem iguais?</strong> A incerteza não fica zero: nunca pode ser menor do que a incerteza de leitura do instrumento.</p>
+      </div>
+    </section>
+
+    <section class="section" id="precisao">
+      <div class="section-head"><span class="section-index">05</span><h2>Precisão não é exatidão</h2></div>
+      <p class="lead">Precisão compara medições entre si. Exatidão compara a média com um valor de referência. Uma não garante a outra.</p>
+      <div class="target-grid" aria-label="Quatro exemplos de precisão e exatidão">
+        <article class="target-card"><svg viewBox="0 0 150 96" role="img" aria-label="Medições juntas no centro do alvo"><circle class="target-ring" cx="75" cy="48" r="35"/><circle class="target-ring" cx="75" cy="48" r="23"/><circle class="target-ring" cx="75" cy="48" r="11"/><circle class="target-center" cx="75" cy="48" r="3"/><circle class="target-dot" cx="73" cy="47" r="2.5"/><circle class="target-dot" cx="78" cy="47" r="2.5"/><circle class="target-dot" cx="75" cy="51" r="2.5"/><circle class="target-dot" cx="72" cy="51" r="2.5"/></svg><h3>Preciso e exato</h3><p>Valores juntos e próximos do centro.</p></article>
+        <article class="target-card"><svg viewBox="0 0 150 96" role="img" aria-label="Medições juntas mas afastadas do centro"><circle class="target-ring" cx="75" cy="48" r="35"/><circle class="target-ring" cx="75" cy="48" r="23"/><circle class="target-ring" cx="75" cy="48" r="11"/><circle class="target-center" cx="75" cy="48" r="3"/><circle class="target-dot" cx="107" cy="34" r="2.5"/><circle class="target-dot" cx="111" cy="36" r="2.5"/><circle class="target-dot" cx="108" cy="40" r="2.5"/><circle class="target-dot" cx="113" cy="41" r="2.5"/></svg><h3>Preciso, não exato</h3><p>Valores juntos, mas deslocados: suspeita de erro sistemático.</p></article>
+        <article class="target-card"><svg viewBox="0 0 150 96" role="img" aria-label="Medições dispersas à volta do centro"><circle class="target-ring" cx="75" cy="48" r="35"/><circle class="target-ring" cx="75" cy="48" r="23"/><circle class="target-ring" cx="75" cy="48" r="11"/><circle class="target-center" cx="75" cy="48" r="3"/><circle class="target-dot" cx="52" cy="38" r="2.5"/><circle class="target-dot" cx="96" cy="57" r="2.5"/><circle class="target-dot" cx="68" cy="69" r="2.5"/><circle class="target-dot" cx="85" cy="29" r="2.5"/></svg><h3>Exato, não preciso</h3><p>Valores dispersos, mas a média fica perto do centro.</p></article>
+        <article class="target-card"><svg viewBox="0 0 150 96" role="img" aria-label="Medições dispersas e afastadas do centro"><circle class="target-ring" cx="75" cy="48" r="35"/><circle class="target-ring" cx="75" cy="48" r="23"/><circle class="target-ring" cx="75" cy="48" r="11"/><circle class="target-center" cx="75" cy="48" r="3"/><circle class="target-dot" cx="39" cy="30" r="2.5"/><circle class="target-dot" cx="108" cy="23" r="2.5"/><circle class="target-dot" cx="111" cy="66" r="2.5"/><circle class="target-dot" cx="45" cy="70" r="2.5"/></svg><h3>Nem preciso nem exato</h3><p>Valores dispersos e longe do centro.</p></article>
+      </div>
+      <div class="compare-strip"><strong>Exemplo dos tempos:</strong> os Buretas têm média 16,00 s, igual à referência, por isso são mais exatos. Os Gobelés têm incerteza 0,01 s, menor do que 0,09 s, por isso são mais precisos.</div>
+      <div class="question" data-quiz="precision">
+        <p><strong>Verifica:</strong> cinco resultados muito próximos entre si indicam sobretudo…</p>
+        <div class="choices"><button class="choice" data-answer="precision">Maior precisão</button><button class="choice" data-answer="accuracy">Maior exatidão</button></div>
+        <p class="feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section" id="praticar">
+      <div class="section-head"><span class="section-index">06</span><h2>Agora tu</h2></div>
+      <p class="lead">Resolve o exercício da apresentação. Podes usar a calculadora do laboratório como apoio; tenta preencher primeiro sem consultar o resultado.</p>
+      <div class="practice">
+        <div class="practice-head"><div><h3>Largura de uma folha A4</h3><p>Régua graduada em milímetros; valor de referência: 21,00 cm.</p></div><span class="source-label">Exercício dos materiais</span></div>
+        <div class="measurements">20,95 · 21,10 · 21,00 · 21,05 · 21,05 cm</div>
+        <div class="form-grid">
+          <div class="answer-field"><label for="ans-reading">a) Incerteza de leitura / cm</label><input id="ans-reading" inputmode="decimal" placeholder="Ex.: 0,05"></div>
+          <div class="answer-field"><label for="ans-mean">b) Valor médio / cm</label><input id="ans-mean" inputmode="decimal" placeholder="Ex.: 21,03"></div>
+          <div class="answer-field"><label for="ans-uncertainty">c) Incerteza absoluta / cm</label><input id="ans-uncertainty" inputmode="decimal" placeholder="Ex.: 0,08"></div>
+          <div class="answer-field"><label for="ans-relative">d) Incerteza relativa / %</label><input id="ans-relative" inputmode="decimal" placeholder="Ex.: 0,38"></div>
+          <div class="answer-field"><label for="ans-error">e) Erro percentual / %</label><input id="ans-error" inputmode="decimal" placeholder="Ex.: 0,14"></div>
+        </div>
+        <div class="form-foot"><button class="small-button" id="check-practice">Verificar respostas</button><span class="tiny" style="margin:0">Usa vírgula ou ponto decimal.</span></div>
+        <p class="practice-result" id="practice-result" aria-live="polite"></p>
+        <div class="solution" id="solution" hidden><strong>Resolução</strong><ul><li>Incerteza de leitura: 0,1 cm ÷ 2 = 0,05 cm.</li><li>Média: 105,15 cm ÷ 5 = 21,03 cm.</li><li>Maior desvio: 0,08 cm; é maior do que a incerteza de leitura. Resultado: L = (21,03 ± 0,08) cm.</li><li>Incerteza relativa: 0,08 ÷ 21,03 × 100 = 0,38 %.</li><li>Erro percentual: |21,00 − 21,03| ÷ 21,00 × 100 = 0,14 %.</li><li>O resultado é preciso (incerteza pequena) e exato (erro percentual inferior a 5 %).</li></ul></div>
+      </div>
+      <div class="footer">Conteúdos e exercício adaptados dos materiais de aula <span>·</span> Física e Química A, 10.º ano</div>
+    </section>
+  </main>
+</div>
+<script>
+(()=>{
+  const links=[...document.querySelectorAll('.toc a')];
+  const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const bar=document.getElementById('progress-bar');
+  const progressText=document.getElementById('progress-text');
+  const progressTrack=document.querySelector('.progress-track');
+  const seen=new Set(JSON.parse(localStorage.getItem('erros-incertezas-seen-v2')||'[]'));
+  function mark(id){seen.add(id);localStorage.setItem('erros-incertezas-seen-v2',JSON.stringify([...seen]));bar.style.width=(seen.size/6*100)+'%';progressTrack.setAttribute('aria-valuenow',String(seen.size));progressText.textContent=seen.size===6?'Percurso concluído':seen.size+' de 6 partes visitadas';}
+  const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));if(e.target.id!=='topo')mark(e.target.id)}})},{rootMargin:'-18% 0px -68% 0px',threshold:0});sections.forEach(s=>obs.observe(s));
+  links.forEach(a=>a.addEventListener('click',()=>{const id=a.getAttribute('href').slice(1);mark(id)}));
+  document.querySelectorAll('.question').forEach(box=>box.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{const right=btn.dataset.answer===box.dataset.quiz;const out=box.querySelector('.feedback');out.textContent=right?(box.dataset.quiz==='systematic'?'Isso mesmo. O desvio repete-se sempre no mesmo sentido.':'Certo. Proximidade entre resultados mede a precisão.'):(box.dataset.quiz==='systematic'?'Ainda não. Como o desvio é sempre no mesmo sentido, é sistemático.':'Não é isso. A exatidão compara a média com o valor de referência.');out.className='feedback '+(right?'good':'bad')})));
+  const input=document.getElementById('measurements');
+  const fmt=(n,d=2)=>n.toFixed(d).replace('.',',');
+  function calculate(){
+    const values=input.value.trim().split(/[;\s]+/).filter(Boolean).map(v=>Number(v.replace(',','.')));
+    const main=document.getElementById('result-main'),steps=document.getElementById('result-steps');
+    if(values.length<2||values.some(v=>!Number.isFinite(v))){main.textContent='Verifica os valores';steps.innerHTML='<li>Introduz pelo menos duas medições numéricas.</li>';return}
+    const mean=values.reduce((a,b)=>a+b,0)/values.length;
+    const maxDev=Math.max(...values.map(v=>Math.abs(v-mean)));
+    const reading=.05,unc=Math.max(reading,maxDev),relative=unc/Math.abs(mean)*100;
+    const shownMean=Number(mean.toFixed(2)),shownUnc=Number(unc.toFixed(2));
+    main.textContent='L = ('+fmt(shownMean)+' ± '+fmt(shownUnc)+') cm';
+    const warning=values.length%2===0?'<li><strong>Nota:</strong> usa-se um número ímpar de medições.</li>':'';
+    steps.innerHTML=warning+'<li>Média: '+fmt(values.reduce((a,b)=>a+b,0))+' ÷ '+values.length+' = '+fmt(shownMean)+' cm</li><li>Maior desvio absoluto: '+fmt(maxDev)+' cm</li><li>Incerteza: maior entre '+fmt(maxDev)+' cm e 0,05 cm</li><li>Incerteza relativa: '+fmt(relative)+' %</li>';
+  }
+  document.getElementById('calculate').addEventListener('click',calculate);
+  input.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key==='Enter')calculate()});
+  const answers=[['ans-reading',.05],['ans-mean',21.03],['ans-uncertainty',.08],['ans-relative',.38],['ans-error',.14]];
+  document.getElementById('check-practice').addEventListener('click',()=>{
+    let correct=0;const missing=[];
+    answers.forEach(([id,target])=>{const el=document.getElementById(id),raw=el.value.trim().replace(',','.');const value=raw===''?NaN:Number(raw);const ok=Number.isFinite(value)&&Math.abs(value-target)<(target<1?.015:.015);el.style.borderColor=ok?'#5c8d67':(raw?'#c66b4b':'#d6d2c8');if(ok)correct++;else missing.push(id)});
+    const out=document.getElementById('practice-result');out.textContent=correct===5?'5 de 5 corretas. Confirma agora o raciocínio na resolução.':correct+' de 5 corretas. Revê as respostas assinaladas e tenta outra vez.';
+    out.style.color=correct===5?'#356b52':'#8b563c';document.getElementById('solution').hidden=false;
+  });
+  // Atualiza a caixa de resultados assim que o estudo abre.
+  calculate();
+  bar.style.width=(seen.size/6*100)+'%';progressTrack.setAttribute('aria-valuenow',String(seen.size));if(seen.size)progressText.textContent=seen.size===6?'Percurso concluído':seen.size+' de 6 partes visitadas';
+})();
+</script>
+</body>
+</html>
